@@ -4,12 +4,12 @@
 
 **A practical, version-aware skills library for serious software engineering with AI coding agents.**
 
-[![Skills](https://img.shields.io/badge/skills-19-6f42c1?style=for-the-badge)](./skills)
+[![Skills](https://img.shields.io/badge/skills-21-6f42c1?style=for-the-badge)](./skills)
 [![Platform](https://img.shields.io/badge/platform-Google%20Antigravity-4285F4?style=for-the-badge)](https://antigravity.google/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f?style=for-the-badge)](./LICENSE)
 [![Validation](https://img.shields.io/badge/validation-automated-success?style=for-the-badge)](.github/workflows/validate-skills.yml)
 
-*Laravel · PHP · MySQL · Oracle · REST APIs · Architecture · Security · Testing · DevOps*
+*Laravel · PHP · MySQL · Oracle · REST APIs · Architecture · Cloudflare · Infrastructure Security · Testing · DevOps*
 
 </div>
 
@@ -19,7 +19,7 @@
 
 AI coding agents can generate code quickly, but reliable engineering requires more than code generation. They need to inspect the real codebase, verify framework and database versions, understand existing behavior, test changes, and respect production safety boundaries.
 
-This repository provides **19 focused Agent Skills** that encode those working practices. Skills are designed for progressive disclosure: the agent can discover a concise description and load the detailed instructions when a task matches.
+This repository provides **21 focused Agent Skills** that encode those working practices. Skills are designed for progressive disclosure: the agent can discover a concise description and load the detailed instructions when a task matches.
 
 > These skills improve consistency; they do not guarantee correctness. Always review changes and verify tests before merging or deploying.
 
@@ -42,6 +42,8 @@ This repository provides **19 focused Agent Skills** that encode those working p
 | [Code Review](./skills/code-review) | Correctness, regressions, security, performance, and maintainability reviews |
 | [Automated Testing](./skills/automated-testing) | Unit, integration, API, database, and browser test strategy |
 | [Security Audit](./skills/security-audit) | Application security review and prioritized remediation |
+| [Cloudflare Security Audit](./skills/cloudflare-security-audit) | Read-only Cloudflare zone, DNS, TLS, WAF, firewall, rate-limit, and token posture review |
+| [Infrastructure Security Audit](./skills/infrastructure-security-audit) | DNS, TLS, HTTP headers, email authentication, exposed services, cloud, and hosting posture review |
 | [Performance Optimization](./skills/performance-optimization) | Measurement-led performance diagnosis and tuning |
 | [System Design](./skills/system-design) | Scalable system design, reliability, tenancy, and trade-offs |
 | [DevOps & Deployment](./skills/devops-deployment) | Release planning, CI/CD, infrastructure, and rollback safety |
@@ -136,7 +138,7 @@ The library consistently instructs agents to:
 
 ```text
 .
-├── skills/                  # 19 independent Agent Skills
+├── skills/                  # 21 independent Agent Skills
 ├── scripts/
 │   ├── install.ps1           # Global or workspace installer
 │   ├── uninstall.ps1         # Safe, confirmation-based removal

@@ -18,6 +18,8 @@ This file is a compact index for humans and tooling. The canonical instructions 
 - [code-review](skills/code-review/SKILL.md)
 - [automated-testing](skills/automated-testing/SKILL.md)
 - [security-audit](skills/security-audit/SKILL.md)
+- [cloudflare-security-audit](skills/cloudflare-security-audit/SKILL.md)
+- [infrastructure-security-audit](skills/infrastructure-security-audit/SKILL.md)
 - [performance-optimization](skills/performance-optimization/SKILL.md)
 - [system-design](skills/system-design/SKILL.md)
 - [devops-deployment](skills/devops-deployment/SKILL.md)
